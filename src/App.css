@@ -1,0 +1,439 @@
+* {
+  margin: 0;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  margin: 1% auto;
+}
+
+.logoScreen {
+  width: 180px;
+}
+
+.sutun1 {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.meedleBox {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.meedleBox p {
+  font-size: 18px;
+}
+
+.boxFlex1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  margin: auto;
+}
+
+.boxFlex1 h1 {
+  font-size: 60px;
+  margin-bottom: 30px;
+}
+
+.boxFlex1 p {
+  color: #5b6574;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.imgBig {
+  width: 60%;
+}
+
+.spanoreng {
+  color: #5eb083;
+}
+
+.boxFlexLogo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  margin: auto;
+  margin-bottom: 65px;
+}
+
+.sections3 {
+  width: 90%;
+  margin: auto;
+  margin-bottom: 54px;
+}
+
+.sections3 h1 {
+  color: #32333d;
+  font-size: 60px;
+  font-weight: 400;
+  font-family: sans-serif;
+  margin-bottom: 20px;
+}
+
+.sections3 p {
+  color: #5b6574;
+  font-size: 24px;
+}
+
+.main {
+  margin-bottom: 136px;
+  margin-top: 80px;
+}
+
+.sections4 {
+  text-align: center;
+}
+
+.sections4 h1 {
+  color: #32333d;
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.sections4 p {
+  color: #5b6574;
+  font-size: 24px;
+  font-weight: bolder;
+  margin-bottom: 62px;
+}
+
+.gridbox4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 90%;
+  margin: auto;
+}
+
+.gridbox4 img {
+  margin-bottom: 20px;
+}
+
+.sections6 {
+  width: 90%;
+  margin: auto;
+  margin-bottom: 60px;
+  margin-top: 60px;
+}
+
+.sections6 h1 {
+  color: #32333d;
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.sections6 .p {
+  color: #5b6574;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.cardVisa {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sections8 {
+  width: 90%;
+  margin: 5% auto;
+}
+
+.sections8 h1 {
+  color: #32333d;
+  font-size: 60px;
+  margin-bottom: 25px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.sections8 h2 {
+  color: #32333d;
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.sections8 p {
+  color: #5b6574;
+  font-size: 24px;
+  margin-bottom: 35px;
+}
+
+.buttonFlex {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.threeCardFlex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sections10 {
+  text-align: center;
+  margin-bottom: 80px;
+  margin-top: 130px;
+}
+
+.h1 {
+  color: #32333d;
+  font-size: 60px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  margin-bottom: 20px;
+}
+
+.sections10 p {
+  color: #5b6574;
+  font-size: 24px;
+  margin-bottom: 38px;
+}
+
+.sections11 {
+  width: 90%;
+  margin: auto;
+  margin-bottom: 73px;
+}
+
+.testimities {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff6ef;
+  border-radius: 20px;
+  padding: 35px;
+  align-items: center;
+}
+
+.lefftBox {
+  background-color: white;
+  padding: 60px 76px;
+  border-radius: 20px;
+  text-align: center;
+  color: #32333d;
+}
+
+.lefftBox img {
+  margin-bottom: 20px;
+}
+
+.lefftBox h4 {
+  font-size: 24px;
+  margin-bottom: 25px;
+}
+
+.lefftBox button {
+  width: 90%;
+  background-color: #e4ecf9;
+  color: #5b6574;
+  border-radius: 15px;
+  padding: 15px 20px;
+  border: none;
+}
+
+.lefftBox button:hover {
+  background-color: #bfd5f7;
+  transition: 1s;
+  transform: scale(1.05);
+}
+
+.textsBoxRight h3 {
+  color: #32333d;
+  font-size: 22px;
+}
+
+.section13 {
+  width: 90%;
+  margin: auto;
+  display: block;
+  margin-bottom: 80px;
+}
+
+.section13 select {
+  width: 70%;
+  padding: 20px 30px;
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0px 0px 10px rgb(225, 225, 225);
+  margin-top: 35px;
+}
+
+.lastBOx {
+  width: 70%;
+  margin-top: 30px;
+  margin-left: 15px;
+}
+
+.footer {
+  background-color: #2a3034;
+  width: 95%;
+  margin: auto;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  color: #747c87;
+  padding: 40px 0;
+}
+
+.footerDiv {
+  display: flex;
+  justify-content: space-around;
+  align-items: start;
+}
+
+.footerDiv h3 {
+  color: #fdfdfd;
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bolder;
+}
+
+.footerDiv span {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: bolder;
+}
+
+.footerDiv span:hover {
+  color: #5eb083;
+}
+
+.sutuni1ofFooter {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.iconBoxFlex {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  text-align: center;
+}
+
+.iconBoxFlex img {
+  padding: 8px;
+  width: 15px;
+  height: 15px;
+  background-color: #272a2d;
+  border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+  .sutun1 {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .buttonFlex {
+    display: grid;
+    grid-template-columns:repeat(2, 1fr);
+  }
+
+  .meedleBox {
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .boxFlex1 {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .boxFlex1 h1 {
+    font-size: 36px;
+  }
+
+  .boxFlex1 p {
+    font-size: 18px;
+  }
+
+  .imgBig {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+  .boxFlexLogo {
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .sections3 h1,
+  .sections4 h1,
+  .sections6 h1,
+  .sections8 h1,
+  .h1 {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .sections3 p,
+  .sections4 p,
+  .sections8 p,
+  .sections10 p {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .mains {
+    flex-direction: column !important;
+    text-align: center;
+  }
+
+  .mains img {
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .gridbox4 {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .cardVisa,
+  .threeCardFlex,
+  .testimities {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .lefftBox {
+    padding: 30px;
+  }
+
+  .section13 select,
+  .lastBOx {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .footerDiv {
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+  }
+
+  .sutuni1ofFooter {
+    justify-content: center;
+  }
+}

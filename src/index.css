@@ -1,0 +1,115 @@
+.buttons {
+  padding: 21px 36px;
+  border-radius: 60px;
+  background-color: #5eb083;
+  color: white;
+  border: none;
+}
+
+.mains {
+  display: flex;
+  align-items: center;
+  width: 90%;
+  margin: 35px auto;
+  justify-content: space-between;
+}
+
+.leftBoxMain {
+  width: 600px;
+}
+
+.leftBoxMain h2 {
+  font-size: 36px;
+  font-weight: bolder;
+  margin-bottom: 20px;
+}
+
+.leftBoxMain p {
+  color: #5b6574;
+  font-size: 24px;
+  font-weight: bolder;
+}
+
+.card p:hover {
+  color: #5eb083;
+}
+
+.visacardbox {
+  padding: 25px 40px;
+  box-shadow: 0px 0px 10px #bbbbbbbb;
+  width: 41%;
+  border-radius: 20px;
+}
+
+.visacardbox p {
+  color: #5b6574;
+}
+
+.visacardbox h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.boxFlexVisa {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.boxFlexVisa p {
+  color: #5b6574;
+  font-size: 17px;
+}
+
+.numberspan {
+  padding: 10px 15px;
+  background-color: #ffbb8a;
+  color: white;
+  border-radius: 50%;
+}
+
+.clearButton {
+  background-color: #e7eefa;
+  color: #5b6574;
+  padding: 21px 36px;
+  border-radius: 60px;
+  border: none;
+}
+
+.firstCard {
+  background-color: #e5edfa;
+  width: 20%;
+  border-radius: 20px;
+  padding: 31px 50px;
+}
+
+.firstCard img {
+  margin-bottom: 30px;
+  margin-top: 8px;
+}
+
+.firstCard h3 {
+  color: #32333d;
+  font-size: 24px;
+  font-weight: bolder;
+  margin-bottom: 25px;
+}
+
+.firstCard h5 {
+  color: #5b6574;
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 130px;
+}
+
+@media (max-width: 768px) {
+  .leftBoxMain p {
+    font-size: 18px;
+    width: 90%;
+    margin: auto;
+    display: none;
+  }
+  .leftBoxMain h2 {
+    display: none;
+  }
+}
